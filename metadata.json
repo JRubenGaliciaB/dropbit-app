@@ -1,0 +1,7 @@
+{
+  "name": "DropBit App",
+  "description": "High-fidelity hydraulic network modeling and operator simulation platform with real-time alerts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
